@@ -1,3 +1,10 @@
+//
+// Created on 17.11.2025
+//
+// Author: Kevin Alessandro
+//
+
+
 // analogClock.js
 // Moves the hour, minute and second hands according to the current local time.
 
