@@ -1,9 +1,7 @@
 # Analog Clock
 
-Die Uhr ist responsive und enthält einen schwarzen Stundenzeiger, einen grauen Minutenzeiger und einen roten Sekundenzeiger.
+The clock is responsive and features a black hour hand, a gray minute hand, and a red second hand.
 
+In the style.css file, I created the clock's design itself—its appearance, the positions of the hands, their colors, and its responsiveness.
 
-In der style.css habe ich das Design der Uhr selbst erstellt – also wie sie aussieht, wo sich die Zeiger befinden, welche Farben sie haben und dass die Uhr responsive ist.
-
-
-In der analogClock.js habe ich definiert, dass die Uhr die aktuelle Zeit anzeigt und dass sich der Sekundenzeiger, Minutenzeiger und Stundenzeiger entsprechend der Zeit bewegen.
+In the analogClock.js file, I defined that the clock displays the current time and that the second, minute, and hour hands move accordingly.
